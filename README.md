@@ -2,7 +2,9 @@
 
 Una pantalla para el Google Nest Hub que se envía desde un Mac: hora, tiempo, calendario de iCloud, aviso de lluvia, próxima alarma y un fondo que sigue el color del cielo a lo largo del día.
 
-**[Ver la demo →](https://quique-such.github.io/nest-hub/)** Puedes mover la hora para ver el modo despertar, el aviso de lluvia, el atardecer y el modo noche.
+![La pantalla al atardecer, con datos de ejemplo](docs/preview.jpg)
+
+**[Ver la demo](https://quique-such.github.io/nest-hub/)** Puedes mover la hora para ver el modo despertar, el aviso de lluvia, el atardecer y el modo noche.
 
 - **Cielo que sigue al sol:** el fondo pasa por amanecer, día, atardecer y noche con las horas reales de salida y puesta de sol de tu ciudad.
 - **Modo noche:** reloj ámbar tenue para no molestar al dormir.
